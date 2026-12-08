@@ -1,0 +1,30 @@
+# Android / Gradle
+local.properties
+.gradle/
+.kotlin/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Audio / Test Recordings
+*.m4a
+*.wav
+*.mp3
+*.aac
+*.ogg
+test_audio/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets / Keystores
+*.jks
+*.keystore
+*.env
+secrets.properties
